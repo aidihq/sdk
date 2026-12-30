@@ -1,5 +1,7 @@
 # AIDI Node SDK
 
+Write all agent-facing content in English, including instructions, rules, skills, prompts and examples. Preserve literal code identifiers, file paths, wire values and user-facing copy when quoting them.
+
 ## Protect existing consumers
 
 - Start with the [public package](packages/node/package.json), [entry point](packages/node/src/index.ts) and [usage examples](packages/node/README.md). Check how an existing caller imports, invokes and handles errors before editing. Preserve the supported Node range, CommonJS, ESM and declaration files.
